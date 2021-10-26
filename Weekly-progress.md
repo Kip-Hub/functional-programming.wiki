@@ -19,4 +19,6 @@ Mijn doel voor deze tweede dag was om wat specifiekere data te kunnen tonen (in 
 Ook heb ik na een nodige refresh van blok tech NPM weer aan de praat gekregen.
 
 
+***
+
 **Woensdag 27 oktober**
