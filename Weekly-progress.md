@@ -17,7 +17,13 @@ fetch('./data/tech-track-dataset.json')
 Mijn doel voor deze tweede dag was om wat specifiekere data te kunnen tonen (in plaats van een array van de gehele dataset), om zo een stapje dichterbij te komen bij het focussen op één vraag en het opschonen van die data. Met onderstaande code heb ik geprobeerd om de antwoorden op 1 specifieke vraag weer te geven. Ook heb ik na een nodige refresh van blok tech NPM weer aan de praat gekregen.
 
 ```js
-
+fetch('/data/tech-track-dataset.json')
+    .then(results => results.json())
+    .then(data => {
+        data.forEach(object => {
+            console.log(object['Wat is je favoriete windrichting?'])
+        })
+    })
 ```
 
 
