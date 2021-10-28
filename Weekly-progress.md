@@ -33,7 +33,7 @@ fetch('/data/tech-track-dataset.json')
 
 **Woensdag 27 oktober**
 
-Deze ochtend hadden kregen we een presentatie over het begrip Functional Programming en wat het precies is, iets wat voor mij tot nu nogal onbekend was. Na deze presentatie heb ik een poging gedaan om de (minimale) code die ik tot nu had om te schrijven naar een meer functionele programming manier. DIt heb ik gedaan door bijvoorbeeld het fetchen van de JSON, en het tonen van data in aparte functions te zetten.
+Deze ochtend hadden kregen we een presentatie over het begrip Functional Programming en wat het precies is, iets wat voor mij tot nu nogal onbekend was. Na deze presentatie heb ik een poging gedaan om de (minimale) code die ik tot nu had om te schrijven naar een meer functionele programming manier. Dit heb ik gedaan door bijvoorbeeld het fetchen van de JSON, en het tonen van data in aparte functions te zetten.
 
 ```js
 async function fetchData(url) {
