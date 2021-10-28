@@ -54,3 +54,5 @@ function parseWindrichting(Arr, key) {
     // return Arr;
 }
 ```
+
+**Donderdag 28 oktober**
