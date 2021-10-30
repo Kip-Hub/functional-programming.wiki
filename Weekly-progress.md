@@ -59,3 +59,17 @@ function parseWindrichting(Arr, key) {
 ***
 
 **Donderdag 28 oktober**
+
+```js
+let cleanedData = []
+
+    for (let i = 0; i < data.length; i++) {
+        cleanedData.push({
+            fav_windrichting: windRichting[i],
+            oogkleur: oogKleur[i],
+            fav_huisdier: huisDier[i]
+        })
+    }
+
+    console.table(cleanedData);
+```
