@@ -60,6 +60,10 @@ function parseWindrichting(Arr, key) {
 
 **Donderdag 28 oktober**
 
+We begonnen deze donderdag met een live-coding sessie van Robert. Deze was erg nuttig, maar zorgde er wel voor dat ik na afloop erg twijfelde over of hetgeen wat ik tot nu had wel 'goed' is. Na Robert ernaar gevraagd te hebben bleek dat wat hij liet zien niet per sé de enige en enig juiste manier is om iets op te lossen, maar gewoon één manier. Dat heeft mijn zelfvertrouwen een erg nodige boost gegeven.
+
+Vervolgens heb ik met hulp van Robert dit stuk code geschreven, wat van de gecleande data een nieuw object maakt, en dit object vervolgens in een tabel in de console weergeeft. Voorheen had ik het namelijk alleen zo dat ik van elke key een array van antwoorden toonde.
+
 ```js
 let cleanedData = []
 
@@ -73,3 +77,15 @@ let cleanedData = []
 
     console.table(cleanedData);
 ```
+
+
+***
+
+
+**Vrijdag 29 oktober**
+
+Nog uittypen
+
+***
+
+### Week 2
