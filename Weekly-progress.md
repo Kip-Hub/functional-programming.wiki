@@ -84,7 +84,23 @@ let cleanedData = []
 
 **Vrijdag 29 oktober**
 
-Nog uittypen
+Helaas was het voor mij vandaag niet mogelijk om aanwezig te zijn wegens werkzaamheden rond Eindhoven centraal (wat mij uren extra reistijd had opgeleverd). Vandaar dat ik besloot om thuis de slides van de theorie over Refactoring en Debugging door te nemen. Daarna ben ik aan de slag gegaan met het tonen van data in de DOM van mijn project (ipv het console loggen van de data). Dit is (deels) gelukt met de volgende code:
+
+```js
+showCleanedData(oogKleur);
+
+function showCleanedData(data) {
+
+    const container = document.querySelector("ul");
+    for (let i = 0; i < data.length; i++) {
+        container.insertAdjacentHTML(
+          'beforeend',`<li>${data[i]}</li>`
+        );
+      }
+}
+```
+
+Het probleem hiermee is echter dat het alleen de array met antwoorden van één vraag kan tonen, en niet het array van de geheel opgeschoonde data (wat ik gisteren beschreef), omdat dit een array is van objecten. Dat is dus iets waar ik komende week nog mee aan de slag kan.
 
 ***
 
