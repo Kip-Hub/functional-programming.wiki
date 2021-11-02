@@ -119,3 +119,9 @@ Het probleem hiermee is echter dat het alleen de array met antwoorden van één 
 * wiki gestructureerd
 * stukje van joke api code herschreven
 * week 1 opdracht uitgebreid
+
+***
+
+**Woensdag 3 november**
+
+***
