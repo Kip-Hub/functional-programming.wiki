@@ -6,7 +6,8 @@
 
 ## 📅 Logboek
 [Logboek](https://github.com/Kip-Hub/functional-programming/wiki/Logboek) 
-* [Week 1](https://github.com/Kip-Hub/functional-programming/wiki/Logboek#week-1)
+* [Week 1](https://github.com/Kip-Hub/functional-programming/wiki/Logboek#week-1)  
+* [Week 2](https://github.com/Kip-Hub/functional-programming/wiki/Logboek#week-2)
 
 ## 📊 Data
 [Fetching data](link)   
