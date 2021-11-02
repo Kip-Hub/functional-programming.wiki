@@ -87,15 +87,13 @@ let cleanedData = []
 Helaas was het voor mij vandaag niet mogelijk om aanwezig te zijn wegens werkzaamheden rond Eindhoven centraal (wat mij uren extra reistijd had opgeleverd). Vandaar dat ik besloot om thuis de slides van de theorie over Refactoring en Debugging door te nemen. Daarna ben ik aan de slag gegaan met het tonen van data in de DOM van mijn project (ipv het console loggen van de data). Dit is (deels) gelukt met de volgende code:
 
 ```js
-showCleanedData(oogKleur);
+showCleanedData(windRichting);
 
 function showCleanedData(data) {
 
     const container = document.querySelector("ul");
     for (let i = 0; i < data.length; i++) {
-        container.insertAdjacentHTML(
-          'beforeend',`<li>${data[i]}</li>`
-        );
+        container.insertAdjacentHTML('beforeend',`<li>${data[i]}</li>`);
       }
 }
 ```
