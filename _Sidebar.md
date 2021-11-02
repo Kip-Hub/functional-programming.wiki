@@ -8,6 +8,7 @@
 * [Logboek](https://github.com/Kip-Hub/functional-programming/wiki/Logboek)
 
 ## 📊 Data
+* [Fetching data](link)
 * [Cleaning data](link)
 
 ## 📚 Theory
