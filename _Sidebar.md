@@ -5,7 +5,7 @@
 [Feedback & peer-reviews](link)
 
 ## 📅 Logboek
-[Logboek](https://github.com/Kip-Hub/functional-programming/wiki/Logboek)   
+[Logboek](https://github.com/Kip-Hub/functional-programming/wiki/Logboek) 
 * [Week 1](https://github.com/Kip-Hub/functional-programming/wiki/Logboek#week-1)
 
 ## 📊 Data
