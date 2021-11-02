@@ -1,5 +1,3 @@
-# 🏠 Home
-
 ## 🚧 Project
 * [Workflow](link)
 * [Feedback & peer-reviews](link)
