@@ -106,4 +106,16 @@ Het probleem hiermee is echter dat het alleen de array met antwoorden van één 
 
 **Maandag 1 november**
 
+* College apis
+* Apis gezocht
+* Random joke api
+* College readmi/wiki
+
 ***
+
+**Dinsdag 2 november**
+
+* College over async 
+* wiki gestructureerd
+* stukje van joke api code herschreven
+* week 1 opdracht uitgebreid
