@@ -105,3 +105,7 @@ Het probleem hiermee is echter dat het alleen de array met antwoorden van één 
 ***
 
 ### Week 2
+
+**Maandag 1 november**
+
+***
