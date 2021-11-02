@@ -8,9 +8,6 @@
 ## 📊 Data
 * [Cleaning data](link)
 
-## 🔍 Research
-* [Functional programming](https://github.com/Kip-Hub/functional-programming/wiki/Research:-functional-programming)
-
 ## 📚 Theory
-* [Functional Programming](link)
+* [Functional Programming](https://github.com/Kip-Hub/functional-programming/wiki/Research:-functional-programming)
 * [Async functions](link)
