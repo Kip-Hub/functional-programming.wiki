@@ -5,7 +5,7 @@
 ## 📅 Logboek
 * [Logboek](https://github.com/Kip-Hub/functional-programming/wiki/Logboek)
 
-## 🧹 Cleaning
+## 📊 Data
 * [Cleaning data](link)
 
 ## 🔍 Research
