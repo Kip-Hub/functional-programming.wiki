@@ -3,7 +3,7 @@
 ## 🚧 Project
 [Workflow](link)   
 [Feedback & peer-reviews](link)  
-[Rubric](link)
+[Rubric](link)  
 [Evaluation](link)
 
 ## 📅 Logboek
