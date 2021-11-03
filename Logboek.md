@@ -65,6 +65,7 @@ function parseWindrichting(Arr, key) {
 We begonnen deze donderdag met een live-coding sessie van Robert. Deze was erg nuttig, maar zorgde er wel voor dat ik na afloop erg twijfelde over of hetgeen wat ik tot nu had wel 'goed' is. Na Robert ernaar gevraagd te hebben bleek dat wat hij liet zien niet per sé de enige en enig juiste manier is om iets op te lossen, maar gewoon één manier. Dat heeft mijn zelfvertrouwen een erg nodige boost gegeven.
 
 
+Ik had wat twijfels over of ik het opschonen van de data moet opdelen in aparte functies die ik dan kan aanroepen op de data, zo had Robert het namelijk laten zien in zijn live-coding sessie. Ik heb Robert hiernaar gevraagd, en hij zei dat er niet echt een goede of foute manier is. 
 Vervolgens heb ik met hulp van Robert dit stuk code geschreven, wat van de gecleande data een nieuw object maakt, en dit object vervolgens in een tabel in de console weergeeft. Voorheen had ik het namelijk alleen zo dat ik van elke key een array van antwoorden toonde.
 
 ```js
@@ -109,10 +110,36 @@ Het probleem hiermee is echter dat het alleen de array met antwoorden van één 
 
 **Maandag 1 november**
 
-* College apis
-* Apis gezocht
-* Random joke api
-* College readme/wiki
+In de ochtend hadden we eerst een college van Suus over het gebruik van externe API's, daarna kregen we de opdracht om op zoek te gaan naar een externe API die we leuk of interessant vonden, om daarmee in het volgende vak (frontend-data) verder te kunnen werken met d3. Ik ben enkele verzamelingen ([lijst 1](https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/) ,  [lijst 2](https://github.com/public-apis/public-apis)) met open data APIs tegengekomen, en heb besloten om te oefenen met het fetchen en gebruiken van externe API data met een vrij simpele [API](https://v2.jokeapi.dev/) die random grappen geeft.
+
+De code ziet er als volgt uit (het fetchen van de data spreekt voor zich):
+
+```js
+fetchData(dataset).then((data) => {
+    console.log(data);
+    let setup = Object.values(data)[3];
+    let delivery = Object.values(data)[4];
+    showSetup(setup);
+    showDelivery(delivery);
+});
+
+function showSetup(data) {
+    const container = document.querySelector("body");
+    container.insertAdjacentHTML('beforeend', `<h2>${data}</h2>`);
+}
+
+function showDelivery(data) {
+    if (data.length > 1) {
+        const container = document.querySelector("body");
+        container.insertAdjacentHTML('beforeend', `<p>${data}</p>`);
+    }
+} 
+
+//Korte toelichting hierbij; de API bevat verschillende soorten grappen, single line grappen, en two part grappen.
+ 
+```
+
+Om de dag af te sluiten hadden we nog een college van een Deanna over hoe zij als oud-student haar documentatie heeft opgezet, en waarom het nuttig is om het op haar manier te doen.
 
 ***
 
