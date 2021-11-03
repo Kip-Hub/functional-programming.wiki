@@ -3,6 +3,7 @@
 ## 🚧 Project
 [Workflow](link)   
 [Feedback & peer-reviews](link)
+[Rubric](link)
 
 ## 📅 Logboek
 [Logboek](https://github.com/Kip-Hub/functional-programming/wiki/Logboek) 
