@@ -4,9 +4,9 @@
 [Workflow](link)   
 [Feedback & peer-reviews](link)  
 [Rubric](link)
+[Evaluation](link)
 
 ## 📅 Logboek
-[Logboek](https://github.com/Kip-Hub/functional-programming/wiki/Logboek) 
 * [Week 1](https://github.com/Kip-Hub/functional-programming/wiki/Logboek#week-1)  
 * [Week 2](https://github.com/Kip-Hub/functional-programming/wiki/Logboek#week-2)
 
