@@ -1,6 +1,6 @@
 Het ophalen van data uit een lokaal bestand of een externe API kan op verschillende manieren gedaan worden. hieronder zijn enkele manieren beschreven:
 
-## Fetch()
+## Fetch
 
 ```js
 fetch('http://example.com/movies.json')
@@ -8,6 +8,10 @@ fetch('http://example.com/movies.json')
   .then(data => console.log(data));
 
 ```
+
+Fetch is eigenlijk een versimpelde en nieuwere versie van XMLHttpRequest.
+
+Ik heb gekozen om Fetch te gebruiken omdat ik de code zoals die hierboven staat erg leesbaar vind. Ondanks dat het eigenlijk een soort van promise is (wat ik een vrij ingewikkeld begrip vind), vind ik het makkelijk te lezen wat er precies gebeurd in de code.
 
 ***
 
@@ -24,6 +28,8 @@ oReq.open("GET", "http://www.example.org/example.txt");
 oReq.send();
 
 ```
+
+
 
 ### Sources
 
