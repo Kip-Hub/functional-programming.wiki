@@ -14,6 +14,9 @@ Bij programmeren heb ik altijd het gevoel dat er een soort van competitie ontsta
 
 Er zijn een hoop dingen die ik achteraf beter had kunnen doen, of nog had willen toevoegen. Maar 2 weken zijn dan ineens toch best kort...
 
+
+* Ik had nog wel iets willen maken waardoor ik de API op de front-end kan filteren door bijv. een dropdown of button of wat dan ook. Zoals ik het nu heb filter ik op welke shows 'ended', of 'running' zijn, maar dit filter kan ik alleen aanpassen vanuit de code.
+
 * Ik had mijn project nog willen opdelen in modules, maar ik ben bang dat als ik dit op korte termijn nog had geprobeerd, het geheel er niet overzichtelijker van was geworden.
 
 * Het schoonmaken van de data heb ik bij het enquete gedeelte niet gedaan met losse functies zoals bijv. een removeCapitals() of een removeSpaces(), dit heb ik bij het api gedeelte wel geprobeerd, maar ik denk dat dit nog beter/efficienter had gekund.
