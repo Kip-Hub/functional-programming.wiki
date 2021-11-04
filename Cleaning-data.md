@@ -25,7 +25,7 @@ Als voorbeeld neem ik een deel van de Dataset van de enquete.
 
 Zoals je in de JSON hierboven ziet begint alles met een hoofdletter, iets wat niet bijzonder prettig werkt als je met de data aan de slag gaat. Verder zijn er dingen als scheidingstekens zoals `, `, `  `, of speciale tekens zoals `/`, `-`. De speciale tekens zorgen voor onnodige problemen wanneer je met de data gaat werken dus het kan verstanding zijn om deze te verwijderen. Bij de scheidingstekens is het vaak zo dat er niet één manier wordt aangehouden, dan is het handig om voor consistentie te zorgen door overal dezelfde scheidingtekens te gebruiken.
 
-Hieronder enkele methodes die gebruikt kunnen worden voor het opschonen:
+### Hieronder enkele methodes (met example code) die gebruikt kunnen worden voor het opschonen:
 
 ### toLowerCase()
 
