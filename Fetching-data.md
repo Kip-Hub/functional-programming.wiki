@@ -1,7 +1,5 @@
 Het ophalen van data uit een lokaal bestand of een externe API kan op verschillende manieren gedaan worden. hieronder zijn enkele manieren beschreven:
 
-## XMLHttpRequest
-
 ## Fetch()
 
 ```js
@@ -28,11 +26,6 @@ oReq.send();
 ```
 
 ### Sources
-
-**Course**
-
-Lecture by Joost Faber   
-Joost's demo code on [github](https://github.com/joostf/async-demo)
 
 **Docs**
 
