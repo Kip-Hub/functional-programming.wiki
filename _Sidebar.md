@@ -1,7 +1,6 @@
 # 🏠 Home
 
 ## 🚧 Project
-[Workflow](https://github.com/Kip-Hub/functional-programming/wiki/workflow)   
 [Feedback & peer-reviews](https://github.com/Kip-Hub/functional-programming/wiki/feedback)  
 [Rubric](https://github.com/Kip-Hub/functional-programming/wiki/rubric)  
 [Evaluation](https://github.com/Kip-Hub/functional-programming/wiki/evaluation)
