@@ -15,4 +15,3 @@
 
 ## 📚 Theory
 [Functional Programming](https://github.com/Kip-Hub/functional-programming/wiki/Functional-programming)   
-[Async functions](https://github.com/Kip-Hub/functional-programming/wiki/Async-functions)
