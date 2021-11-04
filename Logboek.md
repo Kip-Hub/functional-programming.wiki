@@ -229,6 +229,6 @@ Aan de code zelf is weinig veranderd, dus vandaag geen code snippet :)
 
 **Vrijdag 5 november**
 
-Beoordeling
+👀
 
 ***
