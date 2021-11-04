@@ -154,9 +154,10 @@ Om de dag af te sluiten hadden we nog een college van een Deanna over hoe zij al
 
 **Woensdag 3 november**
 
-* wiki/readme uitbreiden
+* Readme geschreven
 * wat variabelen aangepast (var -> let)
 * windrichtingen gefixed
+* styling toegepast op API deel
 
 ***
 
