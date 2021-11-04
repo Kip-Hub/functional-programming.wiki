@@ -1,1 +1,1 @@
-.
+![rubric](https://i.imgur.com/fIsPUV5.png)
