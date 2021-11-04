@@ -5,7 +5,7 @@ Ik heb tijdens dit vak enorm veel geleerd. Voorheen wist ik eigenlijk niet echt 
 De eerste week was wel een soort van overweldigend, vooral omdat de opdracht niet echt heel duidelijk beschreven was, en we in zekere zin in het diepe werden gegooid. Daar had ik wel moeite mee omdat ik niet echt een goed beeld had van of hetgeen wat ik gemaakt had goed, of fout was. 
 Ik heb het wel naar mijn zin gehad (ondanks de lange reistijd vanuit Eindhoven elke dag), en heb veel geleerd. Toch denk ik dat ik het nog leuker ga vinden als we met D3 beginnen en echt iets visueels gaan maken. Het opschonen van data vind ik namelijk niet bijzonder leuk, ookal begrijp ik dat het nodig is. 
 
-### Wat ik jammer vind
+### Waar ik van baal
 
 Ik denk dat dit meer aan mezelf ligt dan aan de opzet van de vakken, Toch wil ik het even benoemen.   
 Bij programmeren heb ik altijd het gevoel dat er een soort van competitie ontstaat onder de studenten, niet bewust. Maar hij is er wel. Ik merk van mezelf dat ik mijn eigen werk continu vergelijk met wat ik bij anderen zie. Ik denk dat dit mij zelf erg beperkt omdat dit mijn motivatie aantast. Als ik zie wat anderen hebben gemaakt denk ik al snel; Wow dat gaat mij niet lukken.
