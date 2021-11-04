@@ -135,33 +135,95 @@ function showDelivery(data) {
     }
 } 
 
-//Korte toelichting hierbij; de API bevat verschillende soorten grappen, single line grappen, en two part grappen.
+//Korte toelichting hierbij; de API bevat verschillende soorten grappen, single line grappen, en two part (setup en delivery) grappen
  
 ```
 
-Om de dag af te sluiten hadden we nog een college van een Deanna over hoe zij als oud-student haar documentatie heeft opgezet, en waarom het nuttig is om het op haar manier te doen.
+Om de dag af te sluiten hadden we nog een college van Deanna over hoe zij haar documentatie had opgezet toen zij Tech Track deed, en wat de voordelen zijn van een duidelijke en gestructureerde documentatie.
 
 ***
 
 **Dinsdag 2 november**
 
-* College over async 
-* wiki gestructureerd
-* stukje van joke api code herschreven
-* week 1 opdracht uitgebreid
+In de ochtend hadden we vandaag een college van Joost Faber over async functions; erg informatief, vooral omdat ik een async functie gebruik om mijn data te fetchen, maar eigenlijk niet wist wat het precies doet.   
+Vervolgens heb ik na een toch wel intimiderend voorbeeld van een readme/wiki te hebben gezien, (in de presentatie van Deanna gisteren) een eerste opzet gemaakt van wat ik qua documentatie allemaal wil verwerken.  
+
+Daarna heb ik de code die ik op maandag voor de random joke API had geschreven, herschreven door het tonen van de grap niet in 2 losse functies te hebben, maar het te combineren in 1 functie die beide onderdelen afhandelt.
+
+```js
+fetchData(dataset).then((data) => {
+    console.log(data);
+    let setup = Object.values(data)[3];
+    let delivery = Object.values(data)[4];
+    showJoke(setup, delivery);
+});
+
+function showJoke(setup, delivery) {
+    const container = document.querySelector("section");
+    container.insertAdjacentHTML(
+        'beforeend', `<h2>${setup}</h2>`
+    );
+
+    if (delivery.length > 0) {
+        container.insertAdjacentHTML(
+            'beforeend', `<p>${delivery}</p>`
+        );
+
+    }
+};
+```
+
+'S avonds heb ik om de dag af te sluiten nog gewerkt aan het visueel maken van de opdracht uit week 1. Ik heb om de windrichtingen uit te werken afbeeldingen gebruikt van een pijl van de betreffende windrichting, en deze dezelfde naam gegeven als de data die ik ophaal. Daardoor kon ik de opgehaalde data als variabele gebruiken om de source van de image te laden, en een id (inmiddels is dit een class omdat het niet uniek hoeft te zijn) toe te wijzen waarmee ik de styling kan definiëren. 
+
+```js
+function renderWindrichtingen(data) {
+
+    const container = document.querySelector("section:first-of-type ul");
+    for (let i = 0; i < data.length; i++) {
+        container.insertAdjacentHTML('beforeend', `<li><img id="${data[i]}"src="../resources/${data[i]}.png"></img></li>`);
+    }
+}
+```
 
 ***
 
 **Woensdag 3 november**
 
-* Readme geschreven
-* wat variabelen aangepast (var -> let)
-* windrichtingen gefixed
-* styling toegepast op API deel
+Vandaag ben ik aan de gang gegaan met een nieuwe API, omdat de random joke API niet veel mogelijkheden biedt om op door te werken. Gisteren had ik de Episodate API gevonden die zich richt op tv series. Deze API leek me een beter uitgangspunt voor de komende vakken, dus ben ik hiermee gaan werken.  
+Met de volgende code maak ik voor elke tv show die ik terug krijg van de API een article aan in de DOM, in dit article plaats ik vervolgens de data over de show met een afbeelding.
+
+```js
+fetchData(dataset)
+.then((data) => {
+    data.tv_shows.forEach((obj) => {
+        const showName = obj.name;
+        const startDate = obj.start_date;
+        const network = obj.network;
+        const showImg = obj.image_thumbnail_path;
+
+        renderShows(showName, startDate, network, showImg);
+    })
+})
+
+function renderShows(name, date, network, img) {
+    const container = document.querySelector("section:first-of-type");
+    const article = document.createElement("article");
+    container.appendChild(article); 
+    article.insertAdjacentHTML('beforeend', `<h2>${name}</h2>`);  
+    article.insertAdjacentHTML('beforeend', `<p>${date}</p>`);
+    article.insertAdjacentHTML('beforeend', `<p>${network}</p>`);
+    article.insertAdjacentHTML('beforeend', `<img src="${img}">`);
+}
+```
+Hier heb ik ook een simpele styling op gebruikt om het er toch iets visueler uit te laten zien.
 
 ***
 
 **Donderdag 4 november**
+
+Aangezien vandaag om 17:00 de deadline is voor het inleveren van mijn repo, heb ik vandaag veel tijd besteed aan het vullen van mijn wiki.  
+Verder heb ik code comments toegevoegd om het makkelijker te maken voor anderen om mijn code te begrijpen.  
+Aan de code zelf is weinig veranderd, dus vandaag geen code snippet :)
 
 ***
 
